@@ -18422,5 +18422,61 @@
     "testo_completo": "Nome: Winx Club - Moonlight Quest\nFormato: NSP\nPeso: 2.4GB\nRegione: 🇪🇺\nLingue: De,En,Es,Fr,It,Jp,Ko,Nl,Pr,Ru,Th,Zh\nVersione: 1.0.1\n⚙️ FIRMWARE RICHIESTO\nBase: 23.0.1\nUpdate: 23.5.0\nPrezzo: €39,99\nUsci",
     "cover_local": "nromsdb/covers/switch_Winx Club - Moonlight Quest_13365.webp",
     "cover_url": "https://raw.githubusercontent.com/Zeyroxx03/nromsdb/main/covers/switch_Winx%20Club%20-%20Moonlight%20Quest_13365.webp"
+  },
+  {
+    "nome": "Tales of Eternia Remastered",
+    "formato": "NSP",
+    "peso": "6GB",
+    "regione": "🇪🇺",
+    "lingue": "De,En,Es,Fr,It,Jp,Ko,Ru,Zh",
+    "link": "https://t.me/c/2332511567/13387",
+    "message_id": 13387,
+    "data": "2026-12-06 21:51:59",
+    "edit_date": "2026-12-06 21:52:02",
+    "testo_completo": "Nome: Tales of Eternia Remastered\nFormato: NSP\nPeso: 6GB\nRegione: 🇪🇺\nLingue: De,En,Es,Fr,It,Jp,Ko,Ru,Zh\nVersione: 2.1.0\n⚙️ FIRMWARE RICHIESTO\nBase: 22.1.0\nUpdate: 23.0.1\nPrezzo: €29,99\nUscita: 16/10/2",
+    "cover_local": "nromsdb/covers/switch_Tales of Eternia Remastered_13387.webp",
+    "cover_url": "https://raw.githubusercontent.com/Zeyroxx03/nromsdb/main/covers/switch_Tales%20of%20Eternia%20Remastered_13387.webp"
+  },
+  {
+    "nome": "Disgaea 5 Complete",
+    "formato": "NSP",
+    "peso": "6.6GB",
+    "regione": "🇪🇺",
+    "lingue": "En,Fr",
+    "link": "https://t.me/c/2332511567/13381",
+    "message_id": 13381,
+    "data": "2026-12-06 21:49:44",
+    "edit_date": "2026-12-06 21:49:47",
+    "testo_completo": "Nome: Disgaea 5 Complete\nFormato: NSP\nPeso: 6.6GB\nRegione: 🇪🇺\nLingue: En,Fr\nVersione: 1.0.4\n⚙️ FIRMWARE RICHIESTO\nBase: 0.0.0\nUpdate: 12.1.0\nPrezzo: €39,99\nUscita: 26/05/2017\nGenere: Strategia\nProdutt",
+    "cover_local": "nromsdb/covers/switch_Disgaea 5 Complete_13381.webp",
+    "cover_url": "https://raw.githubusercontent.com/Zeyroxx03/nromsdb/main/covers/switch_Disgaea%205%20Complete_13381.webp"
+  },
+  {
+    "nome": "The Falconeer: Warrior Edition",
+    "formato": "NSP",
+    "peso": "1.7GB",
+    "regione": "🇪🇺",
+    "lingue": "De,En,Es,Fr,It,Ko,Pr,Ru,Zh",
+    "link": "https://t.me/c/2332511567/13376",
+    "message_id": 13376,
+    "data": "2026-12-06 21:19:52",
+    "edit_date": "2026-12-06 21:20:06",
+    "testo_completo": "Nome: The Falconeer: Warrior Edition\nFormato: NSP\nPeso: 1.7GB\nRegione: 🇪🇺\nLingue: De,En,Es,Fr,It,Ko,Pr,Ru,Zh\nVersione: 1.4.29.0\n⚙️ FIRMWARE RICHIESTO\nBase: 11.0.1\nUpdate: 12.1.0\nPrezzo: €29,99\nUscita:",
+    "cover_local": "nromsdb/covers/switch_The Falconeer Warrior Edition_13376.webp",
+    "cover_url": "https://raw.githubusercontent.com/Zeyroxx03/nromsdb/main/covers/switch_The%20Falconeer%20Warrior%20Edition_13376.webp"
+  },
+  {
+    "nome": "Kirby e la terra perduta",
+    "formato": "NSP",
+    "peso": "5.9GB",
+    "regione": "🇪🇺",
+    "lingue": "De,En,Es,Fr,It,Jp,Ko,Nl,Zh",
+    "link": "https://t.me/c/2332511567/13370",
+    "message_id": 13370,
+    "data": "2026-12-06 19:47:15",
+    "edit_date": "2026-12-06 19:47:18",
+    "testo_completo": "Nome: Kirby e la terra perduta\nFormato: NSP\nPeso: 5.9GB\nRegione: 🇪🇺\nLingue: De,En,Es,Fr,It,Jp,Ko,Nl,Zh\nVersione: 1.1.0\n⚙️ FIRMWARE RICHIESTO\nBase: 11.0.0\nUpdate: 19.0.1\nPrezzo: €59,99\nUscita: 25/03/20",
+    "cover_local": "nromsdb/covers/switch_Kirby e la terra perduta_13370.webp",
+    "cover_url": "https://raw.githubusercontent.com/Zeyroxx03/nromsdb/main/covers/switch_Kirby%20e%20la%20terra%20perduta_13370.webp"
   }
 ]
