@@ -18408,5 +18408,19 @@
     "testo_completo": "Nome: SPY×ANYA: Operation Memories\nFormato: NSP\nPeso: 5.1GB\nRegione: 🇪🇺\nLingue: De,En,Es,Fr,It\nVersione: 1.0.1\n⚙️ FIRMWARE RICHIESTO\nBase: 17.0.1\nUpdate: 18.0.1\nPrezzo: €49,99\nUscita: 28/06/2024\nGener",
     "cover_local": "nromsdb/covers/switch_SPY×ANYA Operation Memories_13345.webp",
     "cover_url": "https://raw.githubusercontent.com/Zeyroxx03/nromsdb/main/covers/switch_SPY%C3%97ANYA%20Operation%20Memories_13345.webp"
+  },
+  {
+    "nome": "Winx Club - Moonlight Quest",
+    "formato": "NSP",
+    "peso": "2.4GB",
+    "regione": "🇪🇺",
+    "lingue": "De,En,Es,Fr,It,Jp,Ko,Nl,Pr,Ru,Th,Zh",
+    "link": "https://t.me/c/2332511567/13365",
+    "message_id": 13365,
+    "data": "2026-12-06 19:40:06",
+    "edit_date": "2026-12-06 19:40:09",
+    "testo_completo": "Nome: Winx Club - Moonlight Quest\nFormato: NSP\nPeso: 2.4GB\nRegione: 🇪🇺\nLingue: De,En,Es,Fr,It,Jp,Ko,Nl,Pr,Ru,Th,Zh\nVersione: 1.0.1\n⚙️ FIRMWARE RICHIESTO\nBase: 23.0.1\nUpdate: 23.5.0\nPrezzo: €39,99\nUsci",
+    "cover_local": "nromsdb/covers/switch_Winx Club - Moonlight Quest_13365.webp",
+    "cover_url": "https://raw.githubusercontent.com/Zeyroxx03/nromsdb/main/covers/switch_Winx%20Club%20-%20Moonlight%20Quest_13365.webp"
   }
 ]
