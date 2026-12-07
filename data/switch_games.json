@@ -18450,5 +18450,19 @@
     "testo_completo": "Nome: Kirby e la terra perduta\nFormato: NSP\nPeso: 5.9GB\nRegione: 🇪🇺\nLingue: De,En,Es,Fr,It,Jp,Ko,Nl,Zh\nVersione: 1.1.0\n⚙️ FIRMWARE RICHIESTO\nBase: 11.0.0\nUpdate: 19.0.1\nPrezzo: €59,99\nUscita: 25/03/20",
     "cover_local": "nromsdb/covers/switch_Kirby e la terra perduta_13370.webp",
     "cover_url": "https://raw.githubusercontent.com/Zeyroxx03/nromsdb/main/covers/switch_Kirby%20e%20la%20terra%20perduta_13370.webp"
+  },
+  {
+    "nome": "NARUTO X BORUTO ULTIMATE NINJA STORM CONNECTIONS",
+    "formato": "NSP",
+    "peso": "17GB",
+    "regione": "🇪🇺",
+    "lingue": "De,En,Es,Fr,It,Ru",
+    "link": "https://t.me/c/2332511567/13393",
+    "message_id": 13393,
+    "data": "2026-12-07 13:22:23",
+    "edit_date": "2026-12-07 13:22:26",
+    "testo_completo": "Nome: NARUTO X BORUTO ULTIMATE NINJA STORM CONNECTIONS\nFormato: NSP\nPeso: 17GB\nRegione: 🇪🇺\nLingue: De,En,Es,Fr,It,Ru\nVersione: 1.7.0\n⚙️ FIRMWARE RICHIESTO\nBase: 14.0.0\nUpdate: 22.5.0\nPrezzo: €59,99\nUs",
+    "cover_local": "nromsdb/covers/switch_NARUTO X BORUTO ULTIMATE NINJA STORM CONNECTIONS_13393.webp",
+    "cover_url": "https://raw.githubusercontent.com/Zeyroxx03/nromsdb/main/covers/switch_NARUTO%20X%20BORUTO%20ULTIMATE%20NINJA%20STORM%20CONNECTIONS_13393.webp"
   }
 ]
