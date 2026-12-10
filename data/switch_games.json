@@ -18478,5 +18478,19 @@
     "testo_completo": "Nome: Kirby Star Allies\nFormato: NSP\nPeso: 4GB\nRegione: 🇪🇺\nLingue: De,En,Es,Fr,It,Jp,Nl\nVersione: 4.0.0a\n⚙️ FIRMWARE RICHIESTO\nBase: 4.1.0\nUpdate: 20.0.1\nPrezzo: €59,99\nUscita: 16/03/2018\nGenere: Azio",
     "cover_local": "nromsdb/covers/switch_Kirby Star Allies_13401.webp",
     "cover_url": "https://raw.githubusercontent.com/Zeyroxx03/nromsdb/main/covers/switch_Kirby%20Star%20Allies_13401.webp"
+  },
+  {
+    "nome": "Il professor Layton e il Nuovo Mondo a vapore",
+    "formato": "NSP",
+    "peso": "10.8GB",
+    "regione": "🇪🇺",
+    "lingue": "De,En,Es,Fr,It,Jp,Ko,Zh",
+    "link": "https://t.me/c/2332511567/13417",
+    "message_id": 13417,
+    "data": "2026-12-10 17:41:01",
+    "edit_date": "2026-12-10 17:46:48",
+    "testo_completo": "Nome: Il professor Layton e il Nuovo Mondo a vapore\nFormato: NSP\nPeso: 10.8GB\nRegione: 🇪🇺\nLingue: De,En,Es,Fr,It,Jp,Ko,Zh\nVersione: 1.0.1\n⚙️ FIRMWARE RICHIESTO\nBase: 21.0.0\nUpdate: 23.5.0\nPrezzo: €64,",
+    "cover_local": "nromsdb/covers/switch_Il professor Layton e il Nuovo Mondo a vapore_13417.webp",
+    "cover_url": "https://raw.githubusercontent.com/Zeyroxx03/nromsdb/main/covers/switch_Il%20professor%20Layton%20e%20il%20Nuovo%20Mondo%20a%20vapore_13417.webp"
   }
 ]
