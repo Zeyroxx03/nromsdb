@@ -18520,5 +18520,19 @@
     "testo_completo": "Nome: Aeruta\nFormato: NSP\nPeso: 507MB\nRegione: 🇺🇸\nLingue: En,Jp,Ko,Zh\nVersione: 1.0.0\n⚙️ FIRMWARE RICHIESTO\nBase: 22.5.0\nPrezzo: €19,5\nUscita: 09/12/2026\nGenere: Azione, Avventura, Simulazione, RPG\nPr",
     "cover_local": "nromsdb/covers/switch_Aeruta_13426.webp",
     "cover_url": "https://raw.githubusercontent.com/Zeyroxx03/nromsdb/main/covers/switch_Aeruta_13426.webp"
+  },
+  {
+    "nome": "Thief: The Dark Project Remastered",
+    "formato": "NSP",
+    "peso": "11.9GB",
+    "regione": "🇪🇺",
+    "lingue": "De,En,Es,Fr,It,Jp,Pr,Zh",
+    "link": "https://t.me/c/2332511567/13436",
+    "message_id": 13436,
+    "data": "2026-12-11 14:24:46",
+    "edit_date": "2026-12-11 14:24:49",
+    "testo_completo": "Nome: Thief: The Dark Project Remastered\nFormato: NSP\nPeso: 11.9GB\nRegione: 🇪🇺\nLingue: De,En,Es,Fr,It,Jp,Pr,Zh\nVersione: 1.0.2\n⚙️ FIRMWARE RICHIESTO\nBase: 23.0.0\nUpdate: 23.5.0\nPrezzo: €29,99\nUscita: ",
+    "cover_local": "nromsdb/covers/switch_Thief The Dark Project Remastered_13436.webp",
+    "cover_url": "https://raw.githubusercontent.com/Zeyroxx03/nromsdb/main/covers/switch_Thief%20The%20Dark%20Project%20Remastered_13436.webp"
   }
 ]
