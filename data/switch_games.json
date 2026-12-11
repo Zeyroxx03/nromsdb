@@ -18492,5 +18492,33 @@
     "testo_completo": "Nome: Il professor Layton e il Nuovo Mondo a vapore\nFormato: NSP\nPeso: 10.8GB\nRegione: 🇪🇺\nLingue: De,En,Es,Fr,It,Jp,Ko,Zh\nVersione: 1.0.1\n⚙️ FIRMWARE RICHIESTO\nBase: 21.0.0\nUpdate: 23.5.0\nPrezzo: €64,",
     "cover_local": "nromsdb/covers/switch_Il professor Layton e il Nuovo Mondo a vapore_13417.webp",
     "cover_url": "https://raw.githubusercontent.com/Zeyroxx03/nromsdb/main/covers/switch_Il%20professor%20Layton%20e%20il%20Nuovo%20Mondo%20a%20vapore_13417.webp"
+  },
+  {
+    "nome": "Yet Another Zombie Survivors",
+    "formato": "NSP",
+    "peso": "3.9GB",
+    "regione": "🇪🇺",
+    "lingue": "De,En,Es,Fr,Jp,Ko,Pr,Ru,Zh",
+    "link": "https://t.me/c/2332511567/13431",
+    "message_id": 13431,
+    "data": "2026-12-11 14:07:47",
+    "edit_date": "2026-12-11 14:07:50",
+    "testo_completo": "Nome: Yet Another Zombie Survivors\nFormato: NSP\nPeso: 3.9GB\nRegione: 🇪🇺\nLingue: De,En,Es,Fr,Jp,Ko,Pr,Ru,Zh\nVersione: 1.0.0\n⚙️ FIRMWARE RICHIESTO\nBase: 23.0.0\nPrezzo: €14,99\nUscita: 30/10/2026\nGenere: ",
+    "cover_local": "nromsdb/covers/switch_Yet Another Zombie Survivors_13431.webp",
+    "cover_url": "https://raw.githubusercontent.com/Zeyroxx03/nromsdb/main/covers/switch_Yet%20Another%20Zombie%20Survivors_13431.webp"
+  },
+  {
+    "nome": "Aeruta",
+    "formato": "NSP",
+    "peso": "507MB",
+    "regione": "🇺🇸",
+    "lingue": "En,Jp,Ko,Zh",
+    "link": "https://t.me/c/2332511567/13426",
+    "message_id": 13426,
+    "data": "2026-12-11 14:01:13",
+    "edit_date": "2026-12-11 14:01:16",
+    "testo_completo": "Nome: Aeruta\nFormato: NSP\nPeso: 507MB\nRegione: 🇺🇸\nLingue: En,Jp,Ko,Zh\nVersione: 1.0.0\n⚙️ FIRMWARE RICHIESTO\nBase: 22.5.0\nPrezzo: €19,5\nUscita: 09/12/2026\nGenere: Azione, Avventura, Simulazione, RPG\nPr",
+    "cover_local": "nromsdb/covers/switch_Aeruta_13426.webp",
+    "cover_url": "https://raw.githubusercontent.com/Zeyroxx03/nromsdb/main/covers/switch_Aeruta_13426.webp"
   }
 ]
