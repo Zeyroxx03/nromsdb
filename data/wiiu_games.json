@@ -1,1 +1,30 @@
-[]
+[
+  {
+    "nome": "Mario Party 10",
+    "formato": "WUP/WUA",
+    "peso": "5.64GB",
+    "regione": "🇪🇺",
+    "lingue": "De,En,Es,Fr,It",
+    "link": "https://t.me/c/2332511567/13461",
+    "message_id": 13461,
+    "data": "2026-12-30 14:26:58",
+    "edit_date": "2026-12-30 14:27:01",
+    "testo_completo": "Nome: Mario Party 10\nFormato: WUP/WUA\nPeso: 5.64GB\nRegione: 🇪🇺\nLingue: De,En,Es,Fr,It\nVersione: v16\n#WIIU #CEMU\n#GAME\n\n➖➖➖➖➖➖➖➖➖\n🔒 PASSWORD PACCHETTO:\nDigita: nintendoroms",
+    "cover_local": "nromsdb/covers/wiiu_Mario Party 10_13461.webp",
+    "cover_url": "https://raw.githubusercontent.com/Zeyroxx03/nromsdb/main/covers/wiiu_Mario%20Party%2010_13461.webp"
+  },
+  {
+    "nome": "Super Mario Maker",
+    "formato": "WUP/WUA",
+    "peso": "2.2GB",
+    "regione": "🇪🇺",
+    "lingue": "De,En,Es,Fr,It,Nl,Pr,Ru",
+    "link": "https://t.me/c/2332511567/13457",
+    "message_id": 13457,
+    "data": "2026-12-30 14:25:57",
+    "edit_date": "2026-12-30 14:26:00",
+    "testo_completo": "Nome: Super Mario Maker\nFormato: WUP/WUA\nPeso: 2.2GB\nRegione: 🇪🇺\nLingue: De,En,Es,Fr,It,Nl,Pr,Ru\nVersione: v272\n#WIIU #CEMU\n#GAME #UPDATE\n\n➖➖➖➖➖➖➖➖➖\n🔒 PASSWORD PACCHETTO:\nDigita: nintendoroms",
+    "cover_local": "nromsdb/covers/wiiu_Super Mario Maker_13457.webp",
+    "cover_url": "https://raw.githubusercontent.com/Zeyroxx03/nromsdb/main/covers/wiiu_Super%20Mario%20Maker_13457.webp"
+  }
+]
